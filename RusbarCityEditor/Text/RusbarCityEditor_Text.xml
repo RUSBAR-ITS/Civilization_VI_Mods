@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_RCE_MOD_NAME" Language="en_US"><Text>Rusbar City Editor</Text></Row>
+    <Row Tag="LOC_RCE_MOD_DESCRIPTION" Language="en_US"><Text>Adds editable, persistent per-city bonuses to yields, Housing, Amenities and Trade Route capacity.</Text></Row>
+    <Row Tag="LOC_RCE_MOD_TEASER" Language="en_US"><Text>Edit the permanent economy bonus of each city.</Text></Row>
+    <Row Tag="LOC_RCE_LAUNCH_TOOLTIP" Language="en_US"><Text>Open City Editor</Text></Row>
+    <Row Tag="LOC_RCE_PANEL_TITLE" Language="en_US"><Text>City Editor</Text></Row>
+    <Row Tag="LOC_RCE_PANEL_HELP" Language="en_US"><Text>These are permanent additions to the selected city's base economy.</Text></Row>
+    <Row Tag="LOC_RCE_CITY" Language="en_US"><Text>City</Text></Row>
+    <Row Tag="LOC_RCE_NO_CITY" Language="en_US"><Text>No city</Text></Row>
+    <Row Tag="LOC_RCE_FOOD" Language="en_US"><Text>[ICON_Food] Food</Text></Row>
+    <Row Tag="LOC_RCE_PRODUCTION" Language="en_US"><Text>[ICON_Production] Production</Text></Row>
+    <Row Tag="LOC_RCE_GOLD" Language="en_US"><Text>[ICON_Gold] Gold</Text></Row>
+    <Row Tag="LOC_RCE_SCIENCE" Language="en_US"><Text>[ICON_Science] Science</Text></Row>
+    <Row Tag="LOC_RCE_CULTURE" Language="en_US"><Text>[ICON_Culture] Culture</Text></Row>
+    <Row Tag="LOC_RCE_FAITH" Language="en_US"><Text>[ICON_Faith] Faith</Text></Row>
+    <Row Tag="LOC_RCE_HOUSING" Language="en_US"><Text>[ICON_Housing] Housing</Text></Row>
+    <Row Tag="LOC_RCE_AMENITIES" Language="en_US"><Text>[ICON_Amenities] Amenities</Text></Row>
+    <Row Tag="LOC_RCE_TRADE_ROUTES" Language="en_US"><Text>[ICON_TradeRoute] Trade Routes</Text></Row>
+    <Row Tag="LOC_RCE_RANGE" Language="en_US"><Text>Whole numbers from -8191 to 8191</Text></Row>
+    <Row Tag="LOC_RCE_APPLY" Language="en_US"><Text>Apply</Text></Row>
+    <Row Tag="LOC_RCE_RESET" Language="en_US"><Text>Reset to zero</Text></Row>
+    <Row Tag="LOC_RCE_CLOSE" Language="en_US"><Text>Close</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_APPLIED" Language="en_US"><Text>City bonuses applied.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_NO_CITY" Language="en_US"><Text>Select one of your cities.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_CITY_NOT_FOUND" Language="en_US"><Text>The selected city is no longer available.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_INVALID_VALUE" Language="en_US"><Text>One or more values are invalid.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_INVALID_FIELD" Language="en_US"><Text>{1}: enter a whole number from {2} to {3}.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_DATABASE_ERROR" Language="en_US"><Text>City Editor database objects are missing. Check Database.log.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_GAMEPLAY_UNAVAILABLE" Language="en_US"><Text>City Editor gameplay script is unavailable. Check Lua.log.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_RUNTIME_ERROR" Language="en_US"><Text>Could not apply bonuses. Check Lua.log.</Text></Row>
+    <Row Tag="LOC_BUILDING_RCE_INTERNAL_NAME" Language="en_US"><Text>City Editor bonus</Text></Row>
+    <Row Tag="LOC_BUILDING_RCE_INTERNAL_DESCRIPTION" Language="en_US"><Text>Internal City Editor object.</Text></Row>
+
+    <Row Tag="LOC_RCE_MOD_NAME" Language="ru_RU"><Text>Rusbar: Редактор города</Text></Row>
+    <Row Tag="LOC_RCE_MOD_DESCRIPTION" Language="ru_RU"><Text>Добавляет изменяемые постоянные бонусы урожайности, жилья, довольства и лимита торговых путей отдельно для каждого города.</Text></Row>
+    <Row Tag="LOC_RCE_MOD_TEASER" Language="ru_RU"><Text>Редактирование постоянной добавки к экономике каждого города.</Text></Row>
+    <Row Tag="LOC_RCE_LAUNCH_TOOLTIP" Language="ru_RU"><Text>Открыть редактор города</Text></Row>
+    <Row Tag="LOC_RCE_PANEL_TITLE" Language="ru_RU"><Text>Редактор города</Text></Row>
+    <Row Tag="LOC_RCE_PANEL_HELP" Language="ru_RU"><Text>Это постоянные добавки к базовой экономике выбранного города.</Text></Row>
+    <Row Tag="LOC_RCE_CITY" Language="ru_RU"><Text>Город</Text></Row>
+    <Row Tag="LOC_RCE_NO_CITY" Language="ru_RU"><Text>Нет города</Text></Row>
+    <Row Tag="LOC_RCE_FOOD" Language="ru_RU"><Text>[ICON_Food] Пища</Text></Row>
+    <Row Tag="LOC_RCE_PRODUCTION" Language="ru_RU"><Text>[ICON_Production] Производство</Text></Row>
+    <Row Tag="LOC_RCE_GOLD" Language="ru_RU"><Text>[ICON_Gold] Золото</Text></Row>
+    <Row Tag="LOC_RCE_SCIENCE" Language="ru_RU"><Text>[ICON_Science] Наука</Text></Row>
+    <Row Tag="LOC_RCE_CULTURE" Language="ru_RU"><Text>[ICON_Culture] Культура</Text></Row>
+    <Row Tag="LOC_RCE_FAITH" Language="ru_RU"><Text>[ICON_Faith] Вера</Text></Row>
+    <Row Tag="LOC_RCE_HOUSING" Language="ru_RU"><Text>[ICON_Housing] Жильё</Text></Row>
+    <Row Tag="LOC_RCE_AMENITIES" Language="ru_RU"><Text>[ICON_Amenities] Довольство</Text></Row>
+    <Row Tag="LOC_RCE_TRADE_ROUTES" Language="ru_RU"><Text>[ICON_TradeRoute] Торговые пути</Text></Row>
+    <Row Tag="LOC_RCE_RANGE" Language="ru_RU"><Text>Целые числа от -8191 до 8191</Text></Row>
+    <Row Tag="LOC_RCE_APPLY" Language="ru_RU"><Text>Применить</Text></Row>
+    <Row Tag="LOC_RCE_RESET" Language="ru_RU"><Text>Сбросить в ноль</Text></Row>
+    <Row Tag="LOC_RCE_CLOSE" Language="ru_RU"><Text>Закрыть</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_APPLIED" Language="ru_RU"><Text>Бонусы города применены.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_NO_CITY" Language="ru_RU"><Text>Выберите один из своих городов.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_CITY_NOT_FOUND" Language="ru_RU"><Text>Выбранный город больше недоступен.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_INVALID_VALUE" Language="ru_RU"><Text>Одно или несколько значений некорректны.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_INVALID_FIELD" Language="ru_RU"><Text>{1}: введите целое число от {2} до {3}.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_DATABASE_ERROR" Language="ru_RU"><Text>Не найдены объекты базы City Editor. Проверьте Database.log.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_GAMEPLAY_UNAVAILABLE" Language="ru_RU"><Text>Игровой скрипт City Editor недоступен. Проверьте Lua.log.</Text></Row>
+    <Row Tag="LOC_RCE_STATUS_RUNTIME_ERROR" Language="ru_RU"><Text>Не удалось применить бонусы. Проверьте Lua.log.</Text></Row>
+    <Row Tag="LOC_BUILDING_RCE_INTERNAL_NAME" Language="ru_RU"><Text>Бонус редактора города</Text></Row>
+    <Row Tag="LOC_BUILDING_RCE_INTERNAL_DESCRIPTION" Language="ru_RU"><Text>Внутренний объект редактора города.</Text></Row>
+  </LocalizedText>
+</GameData>

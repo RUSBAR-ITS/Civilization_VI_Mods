@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="df0a890f-28d6-4f42-bc86-5ce41c63593c" version="2">
+  <Properties>
+    <Name>LOC_RCE_MOD_NAME</Name>
+    <Description>LOC_RCE_MOD_DESCRIPTION</Description>
+    <Teaser>LOC_RCE_MOD_TEASER</Teaser>
+    <Authors>RUSBAR</Authors>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+
+  <InGameActions>
+    <UpdateDatabase id="RCE_Database">
+      <File>Data/RusbarCityEditor.sql</File>
+    </UpdateDatabase>
+
+    <UpdateText id="RCE_Localization">
+      <File>Text/RusbarCityEditor_Text.xml</File>
+    </UpdateText>
+
+    <AddGameplayScripts id="RCE_Gameplay">
+      <File priority="100">Gameplay/RusbarCityEditor_Gameplay.lua</File>
+    </AddGameplayScripts>
+
+    <AddUserInterfaces id="RCE_UI">
+      <Properties>
+        <Context>InGame</Context>
+        <LoadOrder>99500</LoadOrder>
+      </Properties>
+      <File>UI/RusbarCityEditor.xml</File>
+    </AddUserInterfaces>
+  </InGameActions>
+
+  <LocalizedText>
+    <Text id="LOC_RCE_MOD_NAME">
+      <en_US>Rusbar City Editor</en_US>
+      <ru_RU>Rusbar: Редактор города</ru_RU>
+    </Text>
+    <Text id="LOC_RCE_MOD_DESCRIPTION">
+      <en_US>Adds editable, persistent per-city bonuses to yields, Housing, Amenities and Trade Route capacity.</en_US>
+      <ru_RU>Добавляет изменяемые постоянные бонусы урожайности, жилья, довольства и лимита торговых путей отдельно для каждого города.</ru_RU>
+    </Text>
+    <Text id="LOC_RCE_MOD_TEASER">
+      <en_US>Edit the permanent economy bonus of each city.</en_US>
+      <ru_RU>Редактирование постоянной добавки к экономике каждого города.</ru_RU>
+    </Text>
+  </LocalizedText>
+
+  <Files>
+    <File>Data/RusbarCityEditor.sql</File>
+    <File>Gameplay/RusbarCityEditor_Gameplay.lua</File>
+    <File>Text/RusbarCityEditor_Text.xml</File>
+    <File>UI/RusbarCityEditor.lua</File>
+    <File>UI/RusbarCityEditor.xml</File>
+  </Files>
+</Mod>

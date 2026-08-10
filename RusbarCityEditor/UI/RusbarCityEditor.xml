@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context Name="RusbarCityEditor">
+  <!-- Temporary parent. The Lua script moves LaunchButton into TopPanel. -->
+  <Container ID="LaunchButtonHome" Anchor="R,T" Size="48,36">
+    <GridButton ID="LaunchButton" Anchor="C,C" Size="42,32" Style="ShellButton"
+                ToolTip="LOC_RCE_LAUNCH_TOOLTIP" ConsumeMouse="1">
+      <Label Anchor="C,C" Offset="0,1" Style="TopBarMeta" String="CE" />
+    </GridButton>
+  </Container>
+
+  <Container ID="EditorPanel" Anchor="R,T" Offset="30,95" Size="460,580"
+             Hidden="1" ConsumeMouse="1">
+    <Grid Anchor="C,C" Size="parent,parent" Style="CityPanelSlotGrid" ConsumeMouse="1">
+      <Stack Anchor="C,T" Offset="0,12" Size="430,auto" StackGrowth="Bottom" Padding="5">
+        <Container Size="parent,34">
+          <Label Anchor="C,C" Size="350,30" Style="DiplomacyCivHeader"
+                 String="LOC_RCE_PANEL_TITLE" FontStyle="Stroke" ColorSet="BodyTextBright" />
+          <GridButton ID="CloseButton" Anchor="R,C" Size="30,28" Style="ShellButton"
+                      ToolTip="LOC_RCE_CLOSE">
+            <Label Anchor="C,C" Style="FontNormal18" String="X" ColorSet="BodyTextBright" />
+          </GridButton>
+        </Container>
+
+        <Label Size="parent,32" Style="FontNormal14" String="LOC_RCE_PANEL_HELP"
+               WrapWidth="425" ColorSet="BodyTextCool" />
+
+        <Container Size="parent,34">
+          <Label Anchor="L,C" Size="150,28" Style="FontNormal14"
+                 String="LOC_RCE_CITY" ColorSet="BodyTextBright" />
+          <PullDown ID="CityPullDown" Anchor="R,C" Size="270,30" Style="PullDownBlue"
+                    ScrollThreshold="400" SpaceForScroll="10" EntryInstance="InstanceOne"
+                    AutoFlip="1" />
+        </Container>
+
+        <Container Size="parent,32">
+          <Label Anchor="L,C" Size="210,28" Style="FontNormal14"
+                 String="LOC_RCE_FOOD" ColorSet="BodyTextBright" />
+          <Grid Anchor="R,C" Size="200,28" Texture="Controls_TextArea"
+                SliceTextureSize="22,22" SliceCorner="11,20">
+            <EditBox ID="FoodInput" Anchor="C,C" Size="188,26" Style="FontNormal14"
+                     FontStyle="Stroke" TextOffset="8" ColorSet="BodyTextBright"
+                     NumberInput="0" EditMode="1" MaxLength="5" ConsumeMouse="1"
+                     HighlightColor="25,120,154,200" />
+          </Grid>
+        </Container>
+
+        <Container Size="parent,32">
+          <Label Anchor="L,C" Size="210,28" Style="FontNormal14"
+                 String="LOC_RCE_PRODUCTION" ColorSet="BodyTextBright" />
+          <Grid Anchor="R,C" Size="200,28" Texture="Controls_TextArea"
+                SliceTextureSize="22,22" SliceCorner="11,20">
+            <EditBox ID="ProductionInput" Anchor="C,C" Size="188,26" Style="FontNormal14"
+                     FontStyle="Stroke" TextOffset="8" ColorSet="BodyTextBright"
+                     NumberInput="0" EditMode="1" MaxLength="5" ConsumeMouse="1"
+                     HighlightColor="25,120,154,200" />
+          </Grid>
+        </Container>
+
+        <Container Size="parent,32">
+          <Label Anchor="L,C" Size="210,28" Style="FontNormal14"
+                 String="LOC_RCE_GOLD" ColorSet="BodyTextBright" />
+          <Grid Anchor="R,C" Size="200,28" Texture="Controls_TextArea"
+                SliceTextureSize="22,22" SliceCorner="11,20">
+            <EditBox ID="GoldInput" Anchor="C,C" Size="188,26" Style="FontNormal14"
+                     FontStyle="Stroke" TextOffset="8" ColorSet="BodyTextBright"
+                     NumberInput="0" EditMode="1" MaxLength="5" ConsumeMouse="1"
+                     HighlightColor="25,120,154,200" />
+          </Grid>
+        </Container>
+
+        <Container Size="parent,32">
+          <Label Anchor="L,C" Size="210,28" Style="FontNormal14"
+                 String="LOC_RCE_SCIENCE" ColorSet="BodyTextBright" />
+          <Grid Anchor="R,C" Size="200,28" Texture="Controls_TextArea"
+                SliceTextureSize="22,22" SliceCorner="11,20">
+            <EditBox ID="ScienceInput" Anchor="C,C" Size="188,26" Style="FontNormal14"
+                     FontStyle="Stroke" TextOffset="8" ColorSet="BodyTextBright"
+                     NumberInput="0" EditMode="1" MaxLength="5" ConsumeMouse="1"
+                     HighlightColor="25,120,154,200" />
+          </Grid>
+        </Container>
+
+        <Container Size="parent,32">
+          <Label Anchor="L,C" Size="210,28" Style="FontNormal14"
+                 String="LOC_RCE_CULTURE" ColorSet="BodyTextBright" />
+          <Grid Anchor="R,C" Size="200,28" Texture="Controls_TextArea"
+                SliceTextureSize="22,22" SliceCorner="11,20">
+            <EditBox ID="CultureInput" Anchor="C,C" Size="188,26" Style="FontNormal14"
+                     FontStyle="Stroke" TextOffset="8" ColorSet="BodyTextBright"
+                     NumberInput="0" EditMode="1" MaxLength="5" ConsumeMouse="1"
+                     HighlightColor="25,120,154,200" />
+          </Grid>
+        </Container>
+
+        <Container Size="parent,32">
+          <Label Anchor="L,C" Size="210,28" Style="FontNormal14"
+                 String="LOC_RCE_FAITH" ColorSet="BodyTextBright" />
+          <Grid Anchor="R,C" Size="200,28" Texture="Controls_TextArea"
+                SliceTextureSize="22,22" SliceCorner="11,20">
+            <EditBox ID="FaithInput" Anchor="C,C" Size="188,26" Style="FontNormal14"
+                     FontStyle="Stroke" TextOffset="8" ColorSet="BodyTextBright"
+                     NumberInput="0" EditMode="1" MaxLength="5" ConsumeMouse="1"
+                     HighlightColor="25,120,154,200" />
+          </Grid>
+        </Container>
+
+        <Container Size="parent,32">
+          <Label Anchor="L,C" Size="210,28" Style="FontNormal14"
+                 String="LOC_RCE_HOUSING" ColorSet="BodyTextBright" />
+          <Grid Anchor="R,C" Size="200,28" Texture="Controls_TextArea"
+                SliceTextureSize="22,22" SliceCorner="11,20">
+            <EditBox ID="HousingInput" Anchor="C,C" Size="188,26" Style="FontNormal14"
+                     FontStyle="Stroke" TextOffset="8" ColorSet="BodyTextBright"
+                     NumberInput="0" EditMode="1" MaxLength="5" ConsumeMouse="1"
+                     HighlightColor="25,120,154,200" />
+          </Grid>
+        </Container>
+
+        <Container Size="parent,32">
+          <Label Anchor="L,C" Size="210,28" Style="FontNormal14"
+                 String="LOC_RCE_AMENITIES" ColorSet="BodyTextBright" />
+          <Grid Anchor="R,C" Size="200,28" Texture="Controls_TextArea"
+                SliceTextureSize="22,22" SliceCorner="11,20">
+            <EditBox ID="AmenitiesInput" Anchor="C,C" Size="188,26" Style="FontNormal14"
+                     FontStyle="Stroke" TextOffset="8" ColorSet="BodyTextBright"
+                     NumberInput="0" EditMode="1" MaxLength="5" ConsumeMouse="1"
+                     HighlightColor="25,120,154,200" />
+          </Grid>
+        </Container>
+
+        <Container Size="parent,32">
+          <Label Anchor="L,C" Size="210,28" Style="FontNormal14"
+                 String="LOC_RCE_TRADE_ROUTES" ColorSet="BodyTextBright" />
+          <Grid Anchor="R,C" Size="200,28" Texture="Controls_TextArea"
+                SliceTextureSize="22,22" SliceCorner="11,20">
+            <EditBox ID="TradeRoutesInput" Anchor="C,C" Size="188,26" Style="FontNormal14"
+                     FontStyle="Stroke" TextOffset="8" ColorSet="BodyTextBright"
+                     NumberInput="0" EditMode="1" MaxLength="5" ConsumeMouse="1"
+                     HighlightColor="25,120,154,200" />
+          </Grid>
+        </Container>
+
+        <Label ID="RangeLabel" Size="parent,22" Style="FontNormal12"
+               String="LOC_RCE_RANGE" Align="Center" ColorSet="BodyTextCool" />
+
+        <Container Size="parent,36">
+          <GridButton ID="ResetButton" Anchor="L,C" Size="200,32" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="LOC_RCE_RESET"
+                   ColorSet="BodyTextBright" />
+          </GridButton>
+          <GridButton ID="ApplyButton" Anchor="R,C" Size="200,32" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="LOC_RCE_APPLY"
+                   ColorSet="BodyTextBright" />
+          </GridButton>
+        </Container>
+
+        <Label ID="StatusLabel" Size="parent,32" Style="FontNormal14" String=""
+               WrapWidth="425" Align="Center" ColorSet="BodyTextBright" />
+      </Stack>
+    </Grid>
+  </Container>
+</Context>
