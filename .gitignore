@@ -1,0 +1,48 @@
+# Civilization VI and ModBuddy build output
+[Bb]uild/
+[Bb]uiltPantry/
+[Pp]antry/
+[Dd]ist/
+[Oo]ut/
+
+# Visual Studio / ModBuddy local state
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiler output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Logs and crash reports
+*.log
+*.dmp
+crash-dumps/
+
+# Temporary and cache files
+*.tmp
+*.temp
+*.bak
+*.cache
+*.orig
+*.sqlite-shm
+*.sqlite-wal
+*.db-shm
+*.db-wal
+~$*
+
+# Local editor history
+.history/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/

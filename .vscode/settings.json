@@ -1,0 +1,73 @@
+{
+  "editor.renderWhitespace": "boundary",
+  "editor.renderControlCharacters": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+  "editor.linkedEditing": true,
+
+  "editor.minimap.enabled": true,
+  "editor.minimap.showSlider": "mouseover",
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.maxColumn": 120,
+
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+
+  "search.exclude": {
+    "**/.git": true,
+    "**/BuiltPantry": true,
+    "**/bin": true,
+    "**/obj": true
+  },
+
+  "files.associations": {
+    "*.modinfo": "xml",
+    "*.artdef": "xml",
+    "*.dep": "xml",
+    "*.xlp": "xml",
+    "*.blp": "xml"
+  },
+
+  "Lua.runtime.version": "Lua 5.1",
+  "Lua.workspace.checkThirdParty": false,
+  "Lua.telemetry.enable": false,
+  "Lua.diagnostics.globals": [
+    "GameInfo",
+    "GameEvents",
+    "Events",
+    "LuaEvents",
+    "Locale",
+    "UI",
+    "UIManager",
+    "ContextPtr",
+    "Controls",
+    "Players",
+    "PlayerManager",
+    "Map",
+    "MapConfiguration",
+    "GameConfiguration",
+    "Modding",
+    "DB",
+    "ExposedMembers"
+  ],
+
+  "[xml]": {
+    "editor.defaultFormatter": "redhat.vscode-xml",
+    "editor.formatOnSave": false,
+    "editor.tabSize": 2
+  },
+
+  "[lua]": {
+    "editor.defaultFormatter": "sumneko.lua",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4
+  },
+
+  "[sql]": {
+    "editor.formatOnSave": false,
+    "editor.tabSize": 4,
+    "editor.wordWrap": "on"
+  }
+}
