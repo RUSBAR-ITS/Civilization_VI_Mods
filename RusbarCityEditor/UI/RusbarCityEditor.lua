@@ -17,6 +17,7 @@ local STATS = {
 };
 
 local m_isButtonAdded = false;
+local m_isInitialized = false;
 local m_selectedCityID = nil;
 
 local function SetStatus(textTag, ...)
@@ -151,6 +152,8 @@ local function ReadRequestedValues()
 end
 
 local function ApplyCurrentInputs()
+  print("Rusbar City Editor UI: Apply clicked");
+
   local playerID, city = FindLocalCity(m_selectedCityID);
   if city == nil then
     SetStatus("LOC_RCE_STATUS_NO_CITY");
@@ -192,6 +195,8 @@ local function ApplyCurrentInputs()
 end
 
 local function OnReset()
+  print("Rusbar City Editor UI: Reset clicked");
+
   for _, stat in ipairs(STATS) do
     stat.Control:SetText("0");
   end
@@ -217,6 +222,9 @@ local function AddButtonToTopPanel()
     rightContents:CalculateSize();
     rightContents:ReprocessAnchoring();
     m_isButtonAdded = true;
+    print("Rusbar City Editor UI: launch button added to TopPanel");
+  else
+    print("Rusbar City Editor UI: TopPanel is not available yet");
   end
 end
 
@@ -247,11 +255,18 @@ local function OnInputHandler(input)
   return false;
 end
 
-local function Initialize()
+local function LateInitialize()
+  if m_isInitialized then
+    AddButtonToTopPanel();
+    return;
+  end
+
   Controls.LaunchButton:RegisterCallback(Mouse.eLClick, function()
+    print("Rusbar City Editor UI: launch button clicked");
     SetPanelVisible(Controls.EditorPanel:IsHidden());
   end);
   Controls.CloseButton:RegisterCallback(Mouse.eLClick, function()
+    print("Rusbar City Editor UI: close button clicked");
     SetPanelVisible(false);
   end);
   Controls.ApplyButton:RegisterCallback(Mouse.eLClick, ApplyCurrentInputs);
@@ -259,11 +274,22 @@ local function Initialize()
   Controls.CityPullDown:RegisterSelectionCallback(OnCitySelected);
 
   ContextPtr:SetInputHandler(OnInputHandler, true);
+  ContextPtr:SetHide(false);
   Events.CitySelectionChanged.Add(OnCitySelectionChanged);
-  Events.LoadScreenClose.Add(AddButtonToTopPanel);
 
+  m_isInitialized = true;
   AddButtonToTopPanel();
   print("Rusbar City Editor: UI initialized");
+end
+
+local function OnGameViewReady()
+  LateInitialize();
+end
+
+local function Initialize()
+  Events.LoadGameViewStateDone.Add(OnGameViewReady);
+  Events.LoadScreenClose.Add(OnGameViewReady);
+  print("Rusbar City Editor UI: waiting for game view");
 end
 
 Initialize();

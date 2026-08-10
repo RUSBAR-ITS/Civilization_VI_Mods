@@ -2,6 +2,7 @@
 
 local MAX_ADJUSTMENT = 1000000;
 local m_isButtonAdded = false;
+local m_isInitialized = false;
 local m_refreshElapsed = 0;
 
 local function SetStatus(textTag, ...)
@@ -42,6 +43,8 @@ local function ParseCustomAmount()
 end
 
 local function AdjustBy(adjustment)
+  print("Rusbar CO2 Editor UI: adjustment requested: " .. tostring(adjustment));
+
   local playerID = Game.GetLocalPlayer();
   if playerID == nil or playerID < 0 then
     SetStatus("LOC_RCO2_STATUS_NO_PLAYER");
@@ -114,6 +117,9 @@ local function AddButtonToTopPanel()
     rightContents:CalculateSize();
     rightContents:ReprocessAnchoring();
     m_isButtonAdded = true;
+    print("Rusbar CO2 Editor UI: launch button added to TopPanel");
+  else
+    print("Rusbar CO2 Editor UI: TopPanel is not available yet");
   end
 end
 
@@ -138,13 +144,20 @@ local function OnInputHandler(input)
   return false;
 end
 
-local function Initialize()
+local function LateInitialize()
+  if m_isInitialized then
+    AddButtonToTopPanel();
+    return;
+  end
+
   Controls.CustomAmountInput:SetText("50");
 
   Controls.LaunchButton:RegisterCallback(Mouse.eLClick, function()
+    print("Rusbar CO2 Editor UI: launch button clicked");
     SetPanelVisible(Controls.EditorPanel:IsHidden());
   end);
   Controls.CloseButton:RegisterCallback(Mouse.eLClick, function()
+    print("Rusbar CO2 Editor UI: close button clicked");
     SetPanelVisible(false);
   end);
   Controls.RefreshButton:RegisterCallback(Mouse.eLClick, RefreshTotal);
@@ -160,11 +173,22 @@ local function Initialize()
 
   ContextPtr:SetInputHandler(OnInputHandler, true);
   ContextPtr:SetUpdate(OnUpdate);
-  Events.LoadScreenClose.Add(AddButtonToTopPanel);
+  ContextPtr:SetHide(false);
 
+  m_isInitialized = true;
   AddButtonToTopPanel();
   RefreshTotal();
   print("Rusbar CO2 Editor: UI initialized");
+end
+
+local function OnGameViewReady()
+  LateInitialize();
+end
+
+local function Initialize()
+  Events.LoadGameViewStateDone.Add(OnGameViewReady);
+  Events.LoadScreenClose.Add(OnGameViewReady);
+  print("Rusbar CO2 Editor UI: waiting for game view");
 end
 
 Initialize();
