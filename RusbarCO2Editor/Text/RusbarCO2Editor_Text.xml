@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_RCO2_MOD_NAME" Language="en_US"><Text>Rusbar CO2 Editor</Text></Row>
+    <Row Tag="LOC_RCO2_MOD_DESCRIPTION" Language="en_US"><Text>Shows and adjusts the planet's total accumulated CO2 without directly editing climate phases.</Text></Row>
+    <Row Tag="LOC_RCO2_MOD_TEASER" Language="en_US"><Text>Add or remove a fixed or custom amount of global CO2.</Text></Row>
+    <Row Tag="LOC_RCO2_LAUNCH_TOOLTIP" Language="en_US"><Text>Open CO2 Editor</Text></Row>
+    <Row Tag="LOC_RCO2_PANEL_TITLE" Language="en_US"><Text>CO2 Editor</Text></Row>
+    <Row Tag="LOC_RCO2_PANEL_HELP" Language="en_US"><Text>Changes only the global CO2 footprint. The current climate phase is not edited or rolled back.</Text></Row>
+    <Row Tag="LOC_RCO2_TOTAL_LABEL" Language="en_US"><Text>Total accumulated CO2 on the planet</Text></Row>
+    <Row Tag="LOC_RCO2_FIXED_REMOVE" Language="en_US"><Text>Remove a fixed amount</Text></Row>
+    <Row Tag="LOC_RCO2_FIXED_ADD" Language="en_US"><Text>Add a fixed amount</Text></Row>
+    <Row Tag="LOC_RCO2_CUSTOM_AMOUNT" Language="en_US"><Text>Custom amount (1–1,000,000)</Text></Row>
+    <Row Tag="LOC_RCO2_REMOVE" Language="en_US"><Text>Remove CO2</Text></Row>
+    <Row Tag="LOC_RCO2_ADD" Language="en_US"><Text>Add CO2</Text></Row>
+    <Row Tag="LOC_RCO2_REFRESH" Language="en_US"><Text>Refresh total</Text></Row>
+    <Row Tag="LOC_RCO2_CLOSE" Language="en_US"><Text>Close</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_APPLIED" Language="en_US"><Text>Applied {1} CO2. New total: {2}.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_ALREADY_ZERO" Language="en_US"><Text>Total CO2 is already zero.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_INVALID_FIELD" Language="en_US"><Text>Enter a whole number from 1 to {1}.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_INVALID_VALUE" Language="en_US"><Text>The requested adjustment is invalid.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_NO_PLAYER" Language="en_US"><Text>No local player is available.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_REQUIRES_GS" Language="en_US"><Text>CO2 Editor requires Gathering Storm.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_DATABASE_ERROR" Language="en_US"><Text>CO2 Editor database objects are missing. Check Database.log.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_GAMEPLAY_UNAVAILABLE" Language="en_US"><Text>CO2 Editor gameplay script is unavailable. Check Lua.log.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_RUNTIME_ERROR" Language="en_US"><Text>Could not adjust CO2. Check Lua.log.</Text></Row>
+
+    <Row Tag="LOC_RCO2_MOD_NAME" Language="ru_RU"><Text>Rusbar: Редактор CO2</Text></Row>
+    <Row Tag="LOC_RCO2_MOD_DESCRIPTION" Language="ru_RU"><Text>Показывает и изменяет общий накопленный CO2 планеты, не редактируя климатические стадии напрямую.</Text></Row>
+    <Row Tag="LOC_RCO2_MOD_TEASER" Language="ru_RU"><Text>Добавление или удаление фиксированного и произвольного количества глобального CO2.</Text></Row>
+    <Row Tag="LOC_RCO2_LAUNCH_TOOLTIP" Language="ru_RU"><Text>Открыть редактор CO2</Text></Row>
+    <Row Tag="LOC_RCO2_PANEL_TITLE" Language="ru_RU"><Text>Редактор CO2</Text></Row>
+    <Row Tag="LOC_RCO2_PANEL_HELP" Language="ru_RU"><Text>Изменяет только глобальный объём CO2. Текущая климатическая стадия не редактируется и не откатывается.</Text></Row>
+    <Row Tag="LOC_RCO2_TOTAL_LABEL" Language="ru_RU"><Text>Общий накопленный CO2 на планете</Text></Row>
+    <Row Tag="LOC_RCO2_FIXED_REMOVE" Language="ru_RU"><Text>Убрать фиксированное количество</Text></Row>
+    <Row Tag="LOC_RCO2_FIXED_ADD" Language="ru_RU"><Text>Добавить фиксированное количество</Text></Row>
+    <Row Tag="LOC_RCO2_CUSTOM_AMOUNT" Language="ru_RU"><Text>Произвольное количество (1–1 000 000)</Text></Row>
+    <Row Tag="LOC_RCO2_REMOVE" Language="ru_RU"><Text>Убрать CO2</Text></Row>
+    <Row Tag="LOC_RCO2_ADD" Language="ru_RU"><Text>Добавить CO2</Text></Row>
+    <Row Tag="LOC_RCO2_REFRESH" Language="ru_RU"><Text>Обновить значение</Text></Row>
+    <Row Tag="LOC_RCO2_CLOSE" Language="ru_RU"><Text>Закрыть</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_APPLIED" Language="ru_RU"><Text>Изменение CO2: {1}. Новое значение: {2}.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_ALREADY_ZERO" Language="ru_RU"><Text>Общий CO2 уже равен нулю.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_INVALID_FIELD" Language="ru_RU"><Text>Введите целое число от 1 до {1}.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_INVALID_VALUE" Language="ru_RU"><Text>Запрошенное изменение некорректно.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_NO_PLAYER" Language="ru_RU"><Text>Локальный игрок недоступен.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_REQUIRES_GS" Language="ru_RU"><Text>Для CO2 Editor требуется Gathering Storm.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_DATABASE_ERROR" Language="ru_RU"><Text>Не найдены объекты базы CO2 Editor. Проверьте Database.log.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_GAMEPLAY_UNAVAILABLE" Language="ru_RU"><Text>Игровой скрипт CO2 Editor недоступен. Проверьте Lua.log.</Text></Row>
+    <Row Tag="LOC_RCO2_STATUS_RUNTIME_ERROR" Language="ru_RU"><Text>Не удалось изменить CO2. Проверьте Lua.log.</Text></Row>
+  </LocalizedText>
+</GameData>

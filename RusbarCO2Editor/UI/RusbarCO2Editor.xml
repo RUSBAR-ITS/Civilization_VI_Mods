@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context Name="RusbarCO2Editor">
+  <Container ID="LaunchButtonHome" Anchor="R,T" Size="52,36">
+    <GridButton ID="LaunchButton" Anchor="C,C" Size="48,32" Style="ShellButton"
+                ToolTip="LOC_RCO2_LAUNCH_TOOLTIP" ConsumeMouse="1">
+      <Label Anchor="C,C" Offset="0,1" Style="TopBarMeta" String="CO2" />
+    </GridButton>
+  </Container>
+
+  <Container ID="EditorPanel" Anchor="R,T" Offset="30,95" Size="470,456"
+             Hidden="1" ConsumeMouse="1">
+    <Grid Anchor="C,C" Size="parent,parent" Style="CityPanelSlotGrid" ConsumeMouse="1">
+      <Stack Anchor="C,T" Offset="0,12" Size="440,auto" StackGrowth="Bottom" Padding="6">
+        <Container Size="parent,34">
+          <Label Anchor="C,C" Size="360,30" Style="DiplomacyCivHeader"
+                 String="LOC_RCO2_PANEL_TITLE" FontStyle="Stroke" ColorSet="BodyTextBright" />
+          <GridButton ID="CloseButton" Anchor="R,C" Size="30,28" Style="ShellButton"
+                      ToolTip="LOC_RCO2_CLOSE">
+            <Label Anchor="C,C" Style="FontNormal18" String="X" ColorSet="BodyTextBright" />
+          </GridButton>
+        </Container>
+
+        <Label Size="parent,44" Style="FontNormal14" String="LOC_RCO2_PANEL_HELP"
+               WrapWidth="435" Align="Center" ColorSet="BodyTextCool" />
+
+        <Label Size="parent,24" Style="FontNormal14" String="LOC_RCO2_TOTAL_LABEL"
+               Align="Center" ColorSet="BodyTextBright" />
+
+        <Container Size="parent,46">
+          <Label ID="TotalValue" Anchor="C,C" Size="330,42" Style="FontNormal28"
+                 String="0" Align="Center" FontStyle="Stroke" ColorSet="BodyTextBright" />
+          <GridButton ID="RefreshButton" Anchor="R,C" Size="42,32" Style="ShellButton"
+                      ToolTip="LOC_RCO2_REFRESH">
+            <Label Anchor="C,C" Style="TopBarMeta" String="R" ColorSet="BodyTextBright" />
+          </GridButton>
+        </Container>
+
+        <Label Size="parent,22" Style="FontNormal14" String="LOC_RCO2_FIXED_REMOVE"
+               Align="Center" ColorSet="BodyTextCool" />
+        <Stack Size="parent,34" StackGrowth="Right" Padding="10">
+          <GridButton ID="Remove500Button" Size="140,32" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="-500" ColorSet="BodyTextBright" />
+          </GridButton>
+          <GridButton ID="Remove100Button" Size="140,32" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="-100" ColorSet="BodyTextBright" />
+          </GridButton>
+          <GridButton ID="Remove50Button" Size="140,32" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="-50" ColorSet="BodyTextBright" />
+          </GridButton>
+        </Stack>
+
+        <Label Size="parent,22" Style="FontNormal14" String="LOC_RCO2_FIXED_ADD"
+               Align="Center" ColorSet="BodyTextCool" />
+        <Stack Size="parent,34" StackGrowth="Right" Padding="10">
+          <GridButton ID="Add50Button" Size="140,32" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="+50" ColorSet="BodyTextBright" />
+          </GridButton>
+          <GridButton ID="Add100Button" Size="140,32" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="+100" ColorSet="BodyTextBright" />
+          </GridButton>
+          <GridButton ID="Add500Button" Size="140,32" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="+500" ColorSet="BodyTextBright" />
+          </GridButton>
+        </Stack>
+
+        <Container Size="parent,34">
+          <Label Anchor="L,C" Size="215,28" Style="FontNormal14"
+                 String="LOC_RCO2_CUSTOM_AMOUNT" ColorSet="BodyTextBright" />
+          <Grid Anchor="R,C" Size="210,28" Texture="Controls_TextArea"
+                SliceTextureSize="22,22" SliceCorner="11,20">
+            <EditBox ID="CustomAmountInput" Anchor="C,C" Size="198,26" Style="FontNormal14"
+                     FontStyle="Stroke" TextOffset="8" ColorSet="BodyTextBright"
+                     NumberInput="1" EditMode="1" MaxLength="7" ConsumeMouse="1"
+                     HighlightColor="25,120,154,200" />
+          </Grid>
+        </Container>
+
+        <Container Size="parent,36">
+          <GridButton ID="CustomRemoveButton" Anchor="L,C" Size="210,32" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="LOC_RCO2_REMOVE"
+                   ColorSet="BodyTextBright" />
+          </GridButton>
+          <GridButton ID="CustomAddButton" Anchor="R,C" Size="210,32" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="LOC_RCO2_ADD"
+                   ColorSet="BodyTextBright" />
+          </GridButton>
+        </Container>
+
+        <Label ID="StatusLabel" Size="parent,38" Style="FontNormal14" String=""
+               WrapWidth="435" Align="Center" ColorSet="BodyTextBright" />
+      </Stack>
+    </Grid>
+  </Container>
+</Context>

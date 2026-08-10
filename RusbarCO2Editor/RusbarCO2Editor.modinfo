@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="4ad65fd8-bc9f-46c8-a8b9-7f772453e096" version="1">
+  <Properties>
+    <Name>LOC_RCO2_MOD_NAME</Name>
+    <Description>LOC_RCO2_MOD_DESCRIPTION</Description>
+    <Teaser>LOC_RCO2_MOD_TEASER</Teaser>
+    <Authors>RUSBAR</Authors>
+    <AffectsSavedGames>1</AffectsSavedGames>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+
+  <References>
+    <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Expansion: Gathering Storm" />
+  </References>
+
+  <InGameActions>
+    <UpdateDatabase id="RCO2_Database">
+      <File>Data/RusbarCO2Editor.sql</File>
+    </UpdateDatabase>
+
+    <UpdateText id="RCO2_Localization">
+      <File>Text/RusbarCO2Editor_Text.xml</File>
+    </UpdateText>
+
+    <AddGameplayScripts id="RCO2_Gameplay">
+      <File priority="100">Gameplay/RusbarCO2Editor_Gameplay.lua</File>
+    </AddGameplayScripts>
+
+    <AddUserInterfaces id="RCO2_UI">
+      <Properties>
+        <Context>InGame</Context>
+        <LoadOrder>99510</LoadOrder>
+      </Properties>
+      <File>UI/RusbarCO2Editor.xml</File>
+    </AddUserInterfaces>
+  </InGameActions>
+
+  <LocalizedText>
+    <Text id="LOC_RCO2_MOD_NAME">
+      <en_US>Rusbar CO2 Editor</en_US>
+      <ru_RU>Rusbar: Редактор CO2</ru_RU>
+    </Text>
+    <Text id="LOC_RCO2_MOD_DESCRIPTION">
+      <en_US>Shows and adjusts the planet's total accumulated CO2 without directly editing climate phases.</en_US>
+      <ru_RU>Показывает и изменяет общий накопленный CO2 планеты, не редактируя климатические стадии напрямую.</ru_RU>
+    </Text>
+    <Text id="LOC_RCO2_MOD_TEASER">
+      <en_US>Add or remove a fixed or custom amount of global CO2.</en_US>
+      <ru_RU>Добавление или удаление фиксированного и произвольного количества глобального CO2.</ru_RU>
+    </Text>
+  </LocalizedText>
+
+  <Files>
+    <File>Data/RusbarCO2Editor.sql</File>
+    <File>Gameplay/RusbarCO2Editor_Gameplay.lua</File>
+    <File>Text/RusbarCO2Editor_Text.xml</File>
+    <File>UI/RusbarCO2Editor.lua</File>
+    <File>UI/RusbarCO2Editor.xml</File>
+  </Files>
+</Mod>
