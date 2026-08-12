@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_R999_MOD_NAME" Language="en_US"><Text>Rusbar: 999 Charges</Text></Row>
+    <Row Tag="LOC_R999_MOD_DESCRIPTION" Language="en_US"><Text>Gives Missionaries and Marcus Licinius Crassus 999 charges, adds a recharge button, and raises human Missionary pressure to 20,000.</Text></Row>
+    <Row Tag="LOC_R999_MOD_TEASER" Language="en_US"><Text>999 rechargeable charges and 20,000 Missionary pressure.</Text></Row>
+    <Row Tag="LOC_R999_RESTORE_TOOLTIP" Language="en_US"><Text>Restore all your living Missionaries and Marcus Licinius Crassus to 999 charges. Use this before Crassus spends his final charge.</Text></Row>
+    <Row Tag="LOC_R999_RESTORE_RESULT" Language="en_US"><Text>Charges checked: Missionaries — {1}, Crassus — {2}; units refilled — {3}.</Text></Row>
+    <Row Tag="LOC_R999_RESTORE_NONE" Language="en_US"><Text>No living Missionaries or Marcus Licinius Crassus were found.</Text></Row>
+    <Row Tag="LOC_R999_RESTORE_UNAVAILABLE" Language="en_US"><Text>The recharge script is unavailable. Check Lua.log.</Text></Row>
+    <Row Tag="LOC_R999_RESTORE_ERROR" Language="en_US"><Text>Could not restore charges. Check Lua.log.</Text></Row>
+
+    <Row Tag="LOC_R999_MOD_NAME" Language="ru_RU"><Text>Rusbar: 999 зарядов</Text></Row>
+    <Row Tag="LOC_R999_MOD_DESCRIPTION" Language="ru_RU"><Text>Даёт миссионерам и Марку Лицинию Крассу 999 зарядов, добавляет кнопку восстановления и повышает давление миссионеров игрока до 20 000.</Text></Row>
+    <Row Tag="LOC_R999_MOD_TEASER" Language="ru_RU"><Text>999 восстанавливаемых зарядов и 20 000 давления миссионеров.</Text></Row>
+    <Row Tag="LOC_R999_RESTORE_TOOLTIP" Language="ru_RU"><Text>Восстановить до 999 заряды всех ваших живых миссионеров и Марка Лициния Красса. Нажмите до того, как Красс потратит последний заряд.</Text></Row>
+    <Row Tag="LOC_R999_RESTORE_RESULT" Language="ru_RU"><Text>Заряды проверены: миссионеров — {1}, Красс — {2}; пополнено юнитов — {3}.</Text></Row>
+    <Row Tag="LOC_R999_RESTORE_NONE" Language="ru_RU"><Text>Живые миссионеры и Марк Лициний Красс не найдены.</Text></Row>
+    <Row Tag="LOC_R999_RESTORE_UNAVAILABLE" Language="ru_RU"><Text>Скрипт восстановления недоступен. Проверьте Lua.log.</Text></Row>
+    <Row Tag="LOC_R999_RESTORE_ERROR" Language="ru_RU"><Text>Не удалось восстановить заряды. Проверьте Lua.log.</Text></Row>
+  </LocalizedText>
+</GameData>

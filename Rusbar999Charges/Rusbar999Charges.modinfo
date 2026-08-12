@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="8c94900e-f6ea-4f53-8165-98f4afc3825b" version="6">
+  <Properties>
+    <Name>LOC_R999_MOD_NAME</Name>
+    <Description>LOC_R999_MOD_DESCRIPTION</Description>
+    <Teaser>LOC_R999_MOD_TEASER</Teaser>
+    <Authors>RUSBAR</Authors>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+
+  <InGameActions>
+    <UpdateDatabase id="R999_Database">
+      <File>Data/Rusbar999Charges.sql</File>
+    </UpdateDatabase>
+
+    <UpdateText id="R999_Localization">
+      <File>Text/Rusbar999Charges_Text.xml</File>
+    </UpdateText>
+
+    <AddGameplayScripts id="R999_Gameplay">
+      <File priority="100">Gameplay/Rusbar999Charges_Gameplay.lua</File>
+    </AddGameplayScripts>
+
+    <AddUserInterfaces id="R999_UI">
+      <Properties>
+        <Context>InGame</Context>
+        <LoadOrder>99510</LoadOrder>
+      </Properties>
+      <File>UI/Rusbar999Charges.xml</File>
+    </AddUserInterfaces>
+  </InGameActions>
+
+  <LocalizedText>
+    <Text id="LOC_R999_MOD_NAME">
+      <en_US>Rusbar: 999 Charges</en_US>
+      <ru_RU>Rusbar: 999 зарядов</ru_RU>
+    </Text>
+    <Text id="LOC_R999_MOD_DESCRIPTION">
+      <en_US>Gives Missionaries and Marcus Licinius Crassus 999 charges, adds a recharge button, and raises human Missionary pressure to 20,000.</en_US>
+      <ru_RU>Даёт миссионерам и Марку Лицинию Крассу 999 зарядов, добавляет кнопку восстановления и повышает давление миссионеров игрока до 20 000.</ru_RU>
+    </Text>
+    <Text id="LOC_R999_MOD_TEASER">
+      <en_US>999 rechargeable charges and 20,000 Missionary pressure.</en_US>
+      <ru_RU>999 восстанавливаемых зарядов и 20 000 давления миссионеров.</ru_RU>
+    </Text>
+  </LocalizedText>
+
+  <Files>
+    <File>Data/Rusbar999Charges.sql</File>
+    <File>Gameplay/Rusbar999Charges_Gameplay.lua</File>
+    <File>Text/Rusbar999Charges_Text.xml</File>
+    <File>UI/Rusbar999Charges.lua</File>
+    <File>UI/Rusbar999Charges.xml</File>
+  </Files>
+</Mod>

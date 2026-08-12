@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="f2811305-9754-4203-a537-bc50d11f2b27" version="4">
+  <Properties>
+    <Name>LOC_RRR_MOD_NAME</Name>
+    <Description>LOC_RRR_MOD_DESCRIPTION</Description>
+    <Teaser>LOC_RRR_MOD_TEASER</Teaser>
+    <Authors>RUSBAR</Authors>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+
+  <InGameActions>
+    <UpdateText id="RRR_Localization">
+      <File>Text/RusbarResearchReset_Text.xml</File>
+    </UpdateText>
+
+    <AddGameplayScripts id="RRR_Gameplay">
+      <File priority="100">Gameplay/RusbarResearchReset_Gameplay.lua</File>
+    </AddGameplayScripts>
+
+    <AddUserInterfaces id="RRR_UI">
+      <Properties>
+        <Context>InGame</Context>
+        <LoadOrder>99520</LoadOrder>
+      </Properties>
+      <File>UI/RusbarResearchReset.xml</File>
+    </AddUserInterfaces>
+  </InGameActions>
+
+  <LocalizedText>
+    <Text id="LOC_RRR_MOD_NAME">
+      <en_US>Rusbar Research Reset</en_US>
+      <ru_RU>Rusbar: Сброс исследований</ru_RU>
+    </Text>
+    <Text id="LOC_RRR_MOD_DESCRIPTION">
+      <en_US>Resets the accumulated progress of the currently selected technology or civic to zero.</en_US>
+      <ru_RU>Сбрасывает до нуля накопленный прогресс текущей технологии или общественного института.</ru_RU>
+    </Text>
+    <Text id="LOC_RRR_MOD_TEASER">
+      <en_US>Start the current technology or civic again from zero.</en_US>
+      <ru_RU>Начните исследование текущей технологии или института заново.</ru_RU>
+    </Text>
+  </LocalizedText>
+
+  <Files>
+    <File>Gameplay/RusbarResearchReset_Gameplay.lua</File>
+    <File>Text/RusbarResearchReset_Text.xml</File>
+    <File>UI/RusbarResearchReset.lua</File>
+    <File>UI/RusbarResearchReset.xml</File>
+  </Files>
+</Mod>

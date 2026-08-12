@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context Name="Rusbar999Charges">
+  <Container ID="RestoreButtonHome" Anchor="R,T" Size="52,36">
+    <GridButton ID="RestoreButton" Anchor="C,C" Size="48,32" Style="ShellButton"
+                ToolTip="LOC_R999_RESTORE_TOOLTIP" ConsumeMouse="1">
+      <Label Anchor="C,C" Offset="0,1" Style="TopBarMeta" String="999" />
+    </GridButton>
+  </Container>
+</Context>

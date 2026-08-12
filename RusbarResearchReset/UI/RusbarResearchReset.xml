@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Context Name="RusbarResearchReset">
+  <Container ID="LaunchButtonHome" Anchor="R,T" Size="52,36">
+    <GridButton ID="LaunchButton" Anchor="C,C" Size="48,32" Style="ShellButton"
+                ToolTip="LOC_RRR_LAUNCH_TOOLTIP" ConsumeMouse="1">
+      <Label Anchor="C,C" Offset="0,1" Style="TopBarMeta" String="RR" />
+    </GridButton>
+  </Container>
+
+  <Container ID="EditorPanel" Anchor="R,T" Offset="30,95" Size="520,450"
+             Hidden="1" ConsumeMouse="1">
+    <Grid Anchor="C,C" Size="parent,parent" Style="CityPanelSlotGrid" ConsumeMouse="1">
+      <Stack Anchor="C,T" Offset="0,12" Size="490,auto" StackGrowth="Bottom" Padding="6">
+        <Container Size="parent,34">
+          <Label Anchor="C,C" Size="400,30" Style="DiplomacyCivHeader"
+                 String="LOC_RRR_PANEL_TITLE" FontStyle="Stroke" ColorSet="BodyTextBright" />
+          <GridButton ID="CloseButton" Anchor="R,C" Size="30,28" Style="ShellButton"
+                      ToolTip="LOC_RRR_CLOSE">
+            <Label Anchor="C,C" Style="FontNormal18" String="X" ColorSet="BodyTextBright" />
+          </GridButton>
+        </Container>
+
+        <Label Size="parent,58" Style="FontNormal14" String="LOC_RRR_PANEL_HELP"
+               WrapWidth="485" Align="Center" ColorSet="BodyTextCool" />
+
+        <Label Size="parent,24" Style="FontNormal16" String="LOC_RRR_TECH_HEADER"
+               Align="Center" FontStyle="Stroke" ColorSet="BodyTextBright" />
+        <Container Size="parent,76">
+          <Label ID="TechNameLabel" Anchor="L,T" Offset="4,4" Size="310,28"
+                 Style="FontNormal18" String="LOC_RRR_NONE_SELECTED"
+                 TruncateWidth="310" ColorSet="BodyTextBright" />
+          <Label ID="TechProgressLabel" Anchor="L,T" Offset="4,38" Size="300,26"
+                 Style="FontNormal14" String="LOC_RRR_NO_PROGRESS" ColorSet="BodyTextCool" />
+          <GridButton ID="ResetTechButton" Anchor="R,C" Size="170,36" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="LOC_RRR_RESET_TECH"
+                   ColorSet="BodyTextBright" />
+          </GridButton>
+        </Container>
+
+        <Label Size="parent,24" Style="FontNormal16" String="LOC_RRR_CIVIC_HEADER"
+               Align="Center" FontStyle="Stroke" ColorSet="BodyTextBright" />
+        <Container Size="parent,76">
+          <Label ID="CivicNameLabel" Anchor="L,T" Offset="4,4" Size="310,28"
+                 Style="FontNormal18" String="LOC_RRR_NONE_SELECTED"
+                 TruncateWidth="310" ColorSet="BodyTextBright" />
+          <Label ID="CivicProgressLabel" Anchor="L,T" Offset="4,38" Size="300,26"
+                 Style="FontNormal14" String="LOC_RRR_NO_PROGRESS" ColorSet="BodyTextCool" />
+          <GridButton ID="ResetCivicButton" Anchor="R,C" Size="170,36" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="LOC_RRR_RESET_CIVIC"
+                   ColorSet="BodyTextBright" />
+          </GridButton>
+        </Container>
+
+        <Container Size="parent,40">
+          <GridButton ID="RefreshButton" Anchor="L,C" Size="150,34" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="LOC_RRR_REFRESH"
+                   ColorSet="BodyTextBright" />
+          </GridButton>
+          <GridButton ID="ResetBothButton" Anchor="R,C" Size="320,34" Style="ShellButton">
+            <Label Anchor="C,C" Style="FontNormal14" String="LOC_RRR_RESET_BOTH"
+                   ColorSet="BodyTextBright" />
+          </GridButton>
+        </Container>
+
+        <Label ID="StatusLabel" Size="parent,48" Style="FontNormal14" String=""
+               WrapWidth="485" Align="Center" ColorSet="BodyTextBright" />
+      </Stack>
+    </Grid>
+  </Container>
+</Context>

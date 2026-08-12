@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_RRR_MOD_NAME" Language="en_US"><Text>Rusbar Research Reset</Text></Row>
+    <Row Tag="LOC_RRR_MOD_DESCRIPTION" Language="en_US"><Text>Resets the accumulated progress of the currently selected technology or civic to zero.</Text></Row>
+    <Row Tag="LOC_RRR_MOD_TEASER" Language="en_US"><Text>Start the current technology or civic again from zero.</Text></Row>
+    <Row Tag="LOC_RRR_LAUNCH_TOOLTIP" Language="en_US"><Text>Open Research Reset</Text></Row>
+    <Row Tag="LOC_RRR_PANEL_TITLE" Language="en_US"><Text>Research Reset</Text></Row>
+    <Row Tag="LOC_RRR_PANEL_HELP" Language="en_US"><Text>Completely removes accumulated progress. A triggered Eureka or Inspiration remains triggered and will not grant its progress again.</Text></Row>
+    <Row Tag="LOC_RRR_TECH_HEADER" Language="en_US"><Text>Current technology</Text></Row>
+    <Row Tag="LOC_RRR_CIVIC_HEADER" Language="en_US"><Text>Current civic</Text></Row>
+    <Row Tag="LOC_RRR_NONE_SELECTED" Language="en_US"><Text>Nothing selected</Text></Row>
+    <Row Tag="LOC_RRR_NO_PROGRESS" Language="en_US"><Text>Progress: —</Text></Row>
+    <Row Tag="LOC_RRR_PROGRESS" Language="en_US"><Text>Progress: {1} / {2}</Text></Row>
+    <Row Tag="LOC_RRR_RESET_TECH" Language="en_US"><Text>Reset technology</Text></Row>
+    <Row Tag="LOC_RRR_RESET_CIVIC" Language="en_US"><Text>Reset civic</Text></Row>
+    <Row Tag="LOC_RRR_RESET_BOTH" Language="en_US"><Text>Reset both</Text></Row>
+    <Row Tag="LOC_RRR_REFRESH" Language="en_US"><Text>Refresh</Text></Row>
+    <Row Tag="LOC_RRR_CLOSE" Language="en_US"><Text>Close</Text></Row>
+    <Row Tag="LOC_RRR_CONFIRM_TECH" Language="en_US"><Text>Reset {1} from {2} progress to zero? A triggered Eureka will not be restored.</Text></Row>
+    <Row Tag="LOC_RRR_CONFIRM_CIVIC" Language="en_US"><Text>Reset {1} from {2} progress to zero? A triggered Inspiration will not be restored.</Text></Row>
+    <Row Tag="LOC_RRR_CONFIRM_BOTH" Language="en_US"><Text>Reset both {1} and {2} to zero? Triggered boosts will remain spent.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_TECH_RESET" Language="en_US"><Text>Technology progress reset. Removed {1} science.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_CIVIC_RESET" Language="en_US"><Text>Civic progress reset. Removed {1} culture.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_BOTH_RESET" Language="en_US"><Text>Both progress values reset. Removed {1} science and {2} culture.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_TECH_ALREADY_ZERO" Language="en_US"><Text>Current technology progress is already zero.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_CIVIC_ALREADY_ZERO" Language="en_US"><Text>Current civic progress is already zero.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_BOTH_ALREADY_ZERO" Language="en_US"><Text>Both progress values are already zero.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_NO_TECH" Language="en_US"><Text>No current technology is selected.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_NO_CIVIC" Language="en_US"><Text>No current civic is selected.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_NO_RESEARCH" Language="en_US"><Text>No current technology or civic is selected.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_NO_PLAYER" Language="en_US"><Text>No local player is available.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_SELECTION_CHANGED" Language="en_US"><Text>The selected research changed. Nothing was reset; try again.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_GAMEPLAY_UNAVAILABLE" Language="en_US"><Text>Research Reset gameplay script is unavailable. Check Lua.log.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_RUNTIME_ERROR" Language="en_US"><Text>Could not reset research progress. Check Lua.log.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_RESET_COMPLETE" Language="en_US"><Text>Research progress reset.</Text></Row>
+
+    <Row Tag="LOC_RRR_MOD_NAME" Language="ru_RU"><Text>Rusbar: Сброс исследований</Text></Row>
+    <Row Tag="LOC_RRR_MOD_DESCRIPTION" Language="ru_RU"><Text>Сбрасывает до нуля накопленный прогресс текущей технологии или общественного института.</Text></Row>
+    <Row Tag="LOC_RRR_MOD_TEASER" Language="ru_RU"><Text>Начните исследование текущей технологии или института заново.</Text></Row>
+    <Row Tag="LOC_RRR_LAUNCH_TOOLTIP" Language="ru_RU"><Text>Открыть сброс исследований</Text></Row>
+    <Row Tag="LOC_RRR_PANEL_TITLE" Language="ru_RU"><Text>Сброс исследований</Text></Row>
+    <Row Tag="LOC_RRR_PANEL_HELP" Language="ru_RU"><Text>Полностью удаляет накопленный прогресс. Полученная эврика или вдохновение останется отмеченной и больше не добавит очки.</Text></Row>
+    <Row Tag="LOC_RRR_TECH_HEADER" Language="ru_RU"><Text>Текущая технология</Text></Row>
+    <Row Tag="LOC_RRR_CIVIC_HEADER" Language="ru_RU"><Text>Текущий общественный институт</Text></Row>
+    <Row Tag="LOC_RRR_NONE_SELECTED" Language="ru_RU"><Text>Ничего не выбрано</Text></Row>
+    <Row Tag="LOC_RRR_NO_PROGRESS" Language="ru_RU"><Text>Прогресс: —</Text></Row>
+    <Row Tag="LOC_RRR_PROGRESS" Language="ru_RU"><Text>Прогресс: {1} / {2}</Text></Row>
+    <Row Tag="LOC_RRR_RESET_TECH" Language="ru_RU"><Text>Сбросить технологию</Text></Row>
+    <Row Tag="LOC_RRR_RESET_CIVIC" Language="ru_RU"><Text>Сбросить институт</Text></Row>
+    <Row Tag="LOC_RRR_RESET_BOTH" Language="ru_RU"><Text>Сбросить оба исследования</Text></Row>
+    <Row Tag="LOC_RRR_REFRESH" Language="ru_RU"><Text>Обновить</Text></Row>
+    <Row Tag="LOC_RRR_CLOSE" Language="ru_RU"><Text>Закрыть</Text></Row>
+    <Row Tag="LOC_RRR_CONFIRM_TECH" Language="ru_RU"><Text>Сбросить прогресс «{1}» с {2} до нуля? Полученная эврика не восстановится.</Text></Row>
+    <Row Tag="LOC_RRR_CONFIRM_CIVIC" Language="ru_RU"><Text>Сбросить прогресс «{1}» с {2} до нуля? Полученное вдохновение не восстановится.</Text></Row>
+    <Row Tag="LOC_RRR_CONFIRM_BOTH" Language="ru_RU"><Text>Сбросить до нуля «{1}» и «{2}»? Полученные ускорения останутся потраченными.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_TECH_RESET" Language="ru_RU"><Text>Прогресс технологии сброшен. Удалено науки: {1}.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_CIVIC_RESET" Language="ru_RU"><Text>Прогресс института сброшен. Удалено культуры: {1}.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_BOTH_RESET" Language="ru_RU"><Text>Оба прогресса сброшены. Удалено науки: {1}, культуры: {2}.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_TECH_ALREADY_ZERO" Language="ru_RU"><Text>Прогресс текущей технологии уже равен нулю.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_CIVIC_ALREADY_ZERO" Language="ru_RU"><Text>Прогресс текущего института уже равен нулю.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_BOTH_ALREADY_ZERO" Language="ru_RU"><Text>Прогресс обоих исследований уже равен нулю.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_NO_TECH" Language="ru_RU"><Text>Текущая технология не выбрана.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_NO_CIVIC" Language="ru_RU"><Text>Текущий общественный институт не выбран.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_NO_RESEARCH" Language="ru_RU"><Text>Технология и общественный институт не выбраны.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_NO_PLAYER" Language="ru_RU"><Text>Локальный игрок недоступен.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_SELECTION_CHANGED" Language="ru_RU"><Text>Выбранное исследование изменилось. Ничего не сброшено — повторите действие.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_GAMEPLAY_UNAVAILABLE" Language="ru_RU"><Text>Игровой скрипт Research Reset недоступен. Проверьте Lua.log.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_RUNTIME_ERROR" Language="ru_RU"><Text>Не удалось сбросить прогресс. Проверьте Lua.log.</Text></Row>
+    <Row Tag="LOC_RRR_STATUS_RESET_COMPLETE" Language="ru_RU"><Text>Прогресс исследования сброшен.</Text></Row>
+  </LocalizedText>
+</GameData>
